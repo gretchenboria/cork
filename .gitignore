@@ -1,0 +1,32 @@
+# Virtual environments & caches
+.venv/
+venv/
+vendor/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.env*
+
+# Local documents, preview wheels, notebooks & large video renders
+*.pdf
+*.whl
+*.ipynb
+*.mp4
+Screenshot*.png
+cloud-express.yaml
+
+# Local planning notes & exploratory scratch directories
+HANDOFF.md
+PLAN.md
+PLAN-r3-chitin-reframe.md
+DECISIONS-r3.md
+test_decisions_quickstart.py
+research/decisions-r3/
+research/m0a/ctd-*/
+research/m0a/*.tsv
+research/m0a/*.txt
+research/m0a/*.parquet
+research/m0a/M0A-CLOSEOUT.md
+research/m0a/count_ctd_chitin.py
+research/papers/

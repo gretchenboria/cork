@@ -1,0 +1,2 @@
+Notification recorded: 2026-12-13T19:42:00-08:00
+User notified to check Europe PMC terms at https://europepmc.org/ and to verify the license of individual retrieved papers for any restrictions.

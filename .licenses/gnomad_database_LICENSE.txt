@@ -1,0 +1,4 @@
+Notification recorded: 2026-12-13T19:42:00-08:00
+User notified to check gnomAD terms and API policies at:
+- https://gnomad.broadinstitute.org/policies
+- https://gnomad.broadinstitute.org/data#api

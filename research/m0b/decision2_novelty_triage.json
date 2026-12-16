@@ -1,0 +1,699 @@
+{
+  "decision_model_id": "gemini-decision-2",
+  "api_version": "v1beta",
+  "total_hypotheses_scored": 16,
+  "total_output_tokens": 0,
+  "mean_latency_ms": 252.7,
+  "preregistered_choice_confidence_floor": 0.7,
+  "records": {
+    "crs_storm_untreated_mono": {
+      "run_key": "crs_storm_untreated_mono",
+      "compartment": "monocytes",
+      "target": "IFN-gamma + TNF-alpha + IL-1beta (Untreated CRS Storm)",
+      "hypothesis": "Synergistic IFN-gamma + TNF-alpha + IL-1beta stimulation drives acute pyrogenic cytokine release syndrome (IL1B, IL6, CXCL8, CCL2) in human monocytes.",
+      "europepmc_query": "(\"IFN-gamma\" OR \"IFNG\") AND (\"TNF\" OR \"TNF-alpha\") AND (\"IL-1beta\" OR \"cytokine release syndrome\") AND monocyte",
+      "europepmc_hit_count": 2903,
+      "top_papers": [
+        {
+          "pmid": "42591810",
+          "title": "When to initiate immunomodulatory therapy in sepsis.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43033300",
+          "title": "Systemic cytokine profiling reveals distinct pro-inflammatory signatures of arboviruses infections.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43121854",
+          "title": "A Passage-Stable Human Colonic Organoid Model of Key Ulcerative Colitis-Associated Inflammatory and Barrier Phenotypes Enables Pharmacological Evaluation and Reveals Donor-Dependent Drug Responses.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 521.7,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.501382,
+        "novelty_distribution": {
+          "established_benchmark": 0.07474348799844624,
+          "white_space_discovery": 0.501382384489683,
+          "indirect_or_partial": 0.4238741275118708
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 2.2192,
+        "evidence_maturity_confidence": 0.546647,
+        "direct_human_test_prob": 0.015911,
+        "direct_human_test_confidence": 0.984089
+      }
+    },
+    "crs_dexamethasone_mono": {
+      "run_key": "crs_dexamethasone_mono",
+      "compartment": "monocytes",
+      "target": "Dexamethasone (1 uM) + CRS Storm",
+      "hypothesis": "Dexamethasone suppresses monocyte cytokine release syndrome chemokines/IL-1beta/IL-6 while also broadly suppressing protective Type-I interferon antiviral ISGs.",
+      "europepmc_query": "Dexamethasone AND (\"cytokine release syndrome\" OR monocyte) AND (\"interferon\" OR \"ISG15\" OR \"antiviral\")",
+      "europepmc_hit_count": 10392,
+      "top_papers": [
+        {
+          "pmid": "41739901",
+          "title": "A systems immunology approach reveals divergent immune profiles of RSV and SARS-CoV-2 infections in infants.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "41702648",
+          "title": "Corticosteroids ameliorate CAR T-cell-induced cytokine-release syndrome without inhibiting multiple myeloma treatment.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42311689",
+          "title": "Gene expression profiling of dendritic cell tolerance dysfunction in women with systemic lupus erythematosus.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 348.5,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.535745,
+        "novelty_distribution": {
+          "established_benchmark": 0.13308376299021185,
+          "indirect_or_partial": 0.5357448389470354,
+          "white_space_discovery": 0.33117139806275275
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 2.4947,
+        "evidence_maturity_confidence": 0.556776,
+        "direct_human_test_prob": 0.015469,
+        "direct_human_test_confidence": 0.984531
+      }
+    },
+    "crs_ruxolitinib_mono": {
+      "run_key": "crs_ruxolitinib_mono",
+      "compartment": "monocytes",
+      "target": "Ruxolitinib (1 uM JAK1/2i) + CRS Storm",
+      "hypothesis": "JAK1/2 inhibition with Ruxolitinib blunts CAR-T cytokine release syndrome inflammation in human myeloid cells but concurrently blocks JAK-STAT antiviral interferon signaling.",
+      "europepmc_query": "Ruxolitinib AND (\"cytokine release syndrome\" OR \"macrophage activation\") AND (\"interferon\" OR monocyte)",
+      "europepmc_hit_count": 1614,
+      "top_papers": [
+        {
+          "pmid": "42746142",
+          "title": "Precision immunomodulation for pediatric hemophagocytic lymphohistiocytosis in intensive care.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43095466",
+          "title": "Monocytes and macrophages in CAR T-cell-associated hematotoxicity: mechanisms linking inflammatory amplification to hematopoietic suppression and opportunities for clinical translation.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42315498",
+          "title": "Targeting the cytokine storm: new therapies in the treatment of pediatric hemophagocytic lymphohistiocytosis.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 208.0,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.552287,
+        "novelty_distribution": {
+          "established_benchmark": 0.1593973411365139,
+          "indirect_or_partial": 0.5522871874028914,
+          "white_space_discovery": 0.2883154714605945
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 2.3451,
+        "evidence_maturity_confidence": 0.587415,
+        "direct_human_test_prob": 0.024001,
+        "direct_human_test_confidence": 0.975999
+      }
+    },
+    "crs_irak4_kd_mono": {
+      "run_key": "crs_irak4_kd_mono",
+      "compartment": "monocytes",
+      "target": "IRAK4 Knockdown + CRS Storm",
+      "hypothesis": "Selective IRAK4 blockade under combined IFN-gamma + TNF-alpha + IL-1beta CRS storm silences MyD88/IL-1R pyrogenic cytokines while sparing STAT1 antiviral ISGs and MHC-I antigen presentation in primary human monocytes.",
+      "europepmc_query": "IRAK4 AND (monocyte OR macrophage) AND (\"IFN-gamma\" OR \"cytokine release syndrome\") AND (\"ISG\" OR \"antiviral\" OR \"sparing\")",
+      "europepmc_hit_count": 112,
+      "top_papers": [
+        {
+          "pmid": "42581325",
+          "title": "Innate immunity: current understandings and future perspectives.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43176195",
+          "title": "PAC1 Receptor Deficiency Reduces Itching in MC903-Induced Atopic Dermatitis: A Comprehensive Gene Expression Analysis Approach.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43052273",
+          "title": "Tissue repair and regeneration: molecular mechanisms and therapeutic interventions.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 177.4,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.709875,
+        "novelty_distribution": {
+          "established_benchmark": 0.04925813602408352,
+          "white_space_discovery": 0.7098750647374138,
+          "indirect_or_partial": 0.24086679923850274
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.8421,
+        "evidence_maturity_confidence": 0.630012,
+        "direct_human_test_prob": 0.010972,
+        "direct_human_test_confidence": 0.989028
+      }
+    },
+    "crs_deucravacitinib_mono": {
+      "run_key": "crs_deucravacitinib_mono",
+      "compartment": "monocytes",
+      "target": "Deucravacitinib (1 uM Allosteric TYK2i) + CRS Storm",
+      "hypothesis": "Allosteric TYK2 pseudokinase inhibition with Deucravacitinib during human monocyte IFN-gamma + TNF-alpha + IL-1beta CRS storm selectively uncouples pyrogenic chemokines from basal/protective antigen-presenting competence.",
+      "europepmc_query": "(Deucravacitinib OR \"BMS-986165\") AND (\"cytokine release syndrome\" OR (\"IFN-gamma\" AND \"TNF\" AND monocyte))",
+      "europepmc_hit_count": 58,
+      "top_papers": [
+        {
+          "pmid": "42397595",
+          "title": "TYK2 signaling as a molecular bridge between cytokine storm and chronic inflammation: therapeutic implications of deucravacitinib.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42871309",
+          "title": "The active immune role of keratinocytes: from passive targets to key hubs in psoriatic inflammation.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43088405",
+          "title": "Therapeutic Strategies Targeting Immune Dysregulation in Systemic Lupus Erythematosus.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 191.4,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.747946,
+        "novelty_distribution": {
+          "indirect_or_partial": 0.21897253112043913,
+          "white_space_discovery": 0.7479456695331681,
+          "established_benchmark": 0.033081799346392785
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.7753,
+        "evidence_maturity_confidence": 0.625761,
+        "direct_human_test_prob": 0.017072,
+        "direct_human_test_confidence": 0.982928
+      }
+    },
+    "crs_pde4b_kd_mono": {
+      "run_key": "crs_pde4b_kd_mono",
+      "compartment": "monocytes",
+      "target": "PDE4B Knockdown + CRS Storm",
+      "hypothesis": "Selective PDE4B knockdown in primary human CD14+ monocytes exposed to triple IFN-gamma + TNF-alpha + IL-1beta CRS storm suppresses pyrogenic TNF/IL1B/CCL2 while preserving protective antiviral ISGs and HLA class I.",
+      "europepmc_query": "PDE4B AND (\"cytokine release syndrome\" OR (\"IFN-gamma\" AND \"TNF\")) AND \"human monocyte\" AND (\"ISG15\" OR \"MX1\" OR \"antiviral\")",
+      "europepmc_hit_count": 0,
+      "top_papers": [],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 185.0,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.911858,
+        "novelty_distribution": {
+          "indirect_or_partial": 0.0687398075124653,
+          "white_space_discovery": 0.9118576625224096,
+          "established_benchmark": 0.019402529965125016
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.3965,
+        "evidence_maturity_confidence": 0.726251,
+        "direct_human_test_prob": 0.010328,
+        "direct_human_test_confidence": 0.989672
+      }
+    },
+    "crs_ripk1_kd_mono": {
+      "run_key": "crs_ripk1_kd_mono",
+      "compartment": "monocytes",
+      "target": "RIPK1 Knockdown + CRS Storm",
+      "hypothesis": "RIPK1 inhibition/knockdown blocks synergistic TNF-alpha + IFN-gamma inflammatory PANoptosis and pyrogenic cytokine amplification while sparing interferon antiviral gene transcription.",
+      "europepmc_query": "RIPK1 AND (\"IFN-gamma\" OR \"IFNG\") AND \"TNF\" AND (PANoptosis OR \"cytokine storm\") AND (monocyte OR macrophage)",
+      "europepmc_hit_count": 220,
+      "top_papers": [
+        {
+          "pmid": "42462691",
+          "title": "PANoptosis in life and death across cell types: From innate immunity to therapeutic implications.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42936766",
+          "title": "NETosis-PANoptosis Crosstalk in Colitis-Associated Colorectal Cancer: Mechanistic Links, Biomarkers, and Therapeutic Prospects.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42285920",
+          "title": "GPR84 aggravates lung inflammation through activating ZBP1-PANoptosome mediated PANoptosis following IAV infection.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 254.8,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.570491,
+        "novelty_distribution": {
+          "white_space_discovery": 0.35583106070042997,
+          "indirect_or_partial": 0.5704914334716985,
+          "established_benchmark": 0.07367750582787161
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 1.0988,
+        "evidence_maturity_confidence": 0.699422,
+        "direct_human_test_prob": 0.0121,
+        "direct_human_test_confidence": 0.9879
+      }
+    },
+    "crs_hdac6_kd_mono": {
+      "run_key": "crs_hdac6_kd_mono",
+      "compartment": "monocytes",
+      "target": "HDAC6 Knockdown + CRS Storm",
+      "hypothesis": "Isoform-selective HDAC6 knockdown in primary human monocytes under triple IFN-gamma + TNF-alpha + IL-1beta CRS storm dampens pyrogenic inflammasome/chemokine output without steroid-like antiviral ISG collapse.",
+      "europepmc_query": "HDAC6 AND (\"cytokine release syndrome\" OR (\"IFN-gamma\" AND \"TNF\" AND \"IL-1beta\")) AND \"human monocyte\" AND \"antiviral\"",
+      "europepmc_hit_count": 11,
+      "top_papers": [
+        {
+          "pmid": "36450305",
+          "title": "Modifiable contributing factors to COVID-19: A comprehensive review.",
+          "journal": "Preprint",
+          "year": "2023"
+        },
+        {
+          "pmid": "31694708",
+          "title": "34th Annual Meeting & Pre-Conference Programs of the Society for Immunotherapy of Cancer (SITC 2019): part 2 : National Harbor, MD, USA. 10 November 2019.",
+          "journal": "Preprint",
+          "year": "2019"
+        },
+        {
+          "pmid": "31592543",
+          "title": "17th International Congress of Immunology, 19-23 October 2019, Beijing, China.",
+          "journal": "Preprint",
+          "year": "2019"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 205.4,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.879868,
+        "novelty_distribution": {
+          "white_space_discovery": 0.879867610756474,
+          "indirect_or_partial": 0.10086765029398277,
+          "established_benchmark": 0.01926473894954331
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.5627,
+        "evidence_maturity_confidence": 0.681076,
+        "direct_human_test_prob": 0.010295,
+        "direct_human_test_confidence": 0.989705
+      }
+    },
+    "crs_acod1_act_mono": {
+      "run_key": "crs_acod1_act_mono",
+      "compartment": "monocytes",
+      "target": "ACOD1 Activation (Endogenous Itaconate) + CRS Storm",
+      "hypothesis": "Transcriptional activation of endogenous ACOD1 (aconitate decarboxylase / itaconate synthesis) in primary human CD14+ monocytes under triple CRS storm uncouples pyrogenic IL-1beta/chemokine storm from antiviral ISG defense.",
+      "europepmc_query": "(ACOD1 OR IRG1) AND (\"CRISPRa\" OR activation) AND (\"cytokine release syndrome\" OR (\"IFN-gamma\" AND \"TNF\" AND \"IL-1beta\")) AND \"human monocyte\"",
+      "europepmc_hit_count": 14,
+      "top_papers": [
+        {
+          "pmid": "42725110",
+          "title": "Next-generation macrophage engineering in cancer therapy: From TAM reprogramming to CAR-macrophages.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42272253",
+          "title": "Spatial architecture of immunometabolism: Mitochondrial\u2011organelle interfaces in immune signaling (Review).",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42608394",
+          "title": "Harnessing macrophage signaling pathways and scalable engineering for next-generation immunotherapies.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 350.6,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.826516,
+        "novelty_distribution": {
+          "white_space_discovery": 0.8265163050674751,
+          "indirect_or_partial": 0.14893000346679516,
+          "established_benchmark": 0.02455369146572985
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.764,
+        "evidence_maturity_confidence": 0.638887,
+        "direct_human_test_prob": 0.012596,
+        "direct_human_test_confidence": 0.987404
+      }
+    },
+    "treg_il6_il23_storm": {
+      "run_key": "treg_il6_il23_storm",
+      "compartment": "cd4_treg",
+      "target": "IL-6 + IL-23 Pathogenic Th17 Storm (Zero-Shot CD4/Treg)",
+      "hypothesis": "Combined IL-6 + IL-23 stimulation destabilizes human FOXP3+ regulatory/CD4 T cells toward pathogenic Th17/inflammatory transcription.",
+      "europepmc_query": "\"IL-6\" AND \"IL-23\" AND (\"Treg\" OR \"FOXP3\") AND (\"Th17\" OR \"destabilization\" OR \"plasticity\") AND human",
+      "europepmc_hit_count": 13171,
+      "top_papers": [
+        {
+          "pmid": "42883805",
+          "title": "Regulatory T Cells Across Oral Diseases: A Narrative Review on a Functional Perspective.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42816543",
+          "title": "The dynamic landscape of T helper cell plasticity and Th17-Treg instability in periodontitis.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43005606",
+          "title": "Regulatory T cell dysfunction and therapeutic advances in rheumatoid arthritis, psoriasis, vitiligo, and systemic lupus erythematosus.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 225.7,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.615339,
+        "novelty_distribution": {
+          "indirect_or_partial": 0.6153390648723488,
+          "white_space_discovery": 0.26570557070341244,
+          "established_benchmark": 0.11895536442423883
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 2.3628,
+        "evidence_maturity_confidence": 0.614901,
+        "direct_human_test_prob": 0.013359,
+        "direct_human_test_confidence": 0.986641
+      }
+    },
+    "treg_il2_pos_ctrl": {
+      "run_key": "treg_il2_pos_ctrl",
+      "compartment": "cd4_treg",
+      "target": "IL-2 Treg Maintenance (Positive Control)",
+      "hypothesis": "Low-dose/direct IL-2 signaling maintains FOXP3, IL2RA (CD25), and CTLA4 lineage stability and suppressive identity in human regulatory CD4+ T cells.",
+      "europepmc_query": "\"IL-2\" AND \"FOXP3\" AND \"IL2RA\" AND \"CTLA4\" AND \"human Treg\" AND stability",
+      "europepmc_hit_count": 129,
+      "top_papers": [
+        {
+          "pmid": "42920839",
+          "title": "Regulatory T cell heterogeneity: who they are, where they come from, and where they go.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42358982",
+          "title": "CD25&lt;sup&gt;+&lt;/sup&gt;CD27&lt;sup&gt;+&lt;/sup&gt;CD70&lt;sup&gt;-&lt;/sup&gt; alloantigen-specific Tregs: promising stable immunotherapy for transplantation.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "41677725",
+          "title": "Beyond Conventional Transcriptional Regulation Function: FOXP3 as an Integrative Hub for Chromatin Interactions and Protein Complexes in Immune Regulation.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 306.9,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.535138,
+        "novelty_distribution": {
+          "established_benchmark": 0.3436145501156167,
+          "white_space_discovery": 0.12124722175975942,
+          "indirect_or_partial": 0.5351382281246239
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 3.4018,
+        "evidence_maturity_confidence": 0.690345,
+        "direct_human_test_prob": 0.01611,
+        "direct_human_test_confidence": 0.98389
+      }
+    },
+    "treg_dexamethasone_storm": {
+      "run_key": "treg_dexamethasone_storm",
+      "compartment": "cd4_treg",
+      "target": "Dexamethasone (1 uM) + IL-6/IL-23 Storm",
+      "hypothesis": "Dexamethasone broadly suppresses T-cell cytokine and proliferation programs under IL-6 + IL-23 exposure at the cost of global T-cell effector/antiviral competence.",
+      "europepmc_query": "Dexamethasone AND (\"CD4\" OR \"Treg\") AND (\"IL-6\" OR \"IL-23\") AND (\"apoptosis\" OR \"immunosuppression\")",
+      "europepmc_hit_count": 7785,
+      "top_papers": [
+        {
+          "pmid": "43048652",
+          "title": "Inflammation Induced Immune Suppression: Implications in Immune Regulation and Tumor Immunity.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42806204",
+          "title": "Yiqi Guben capsule alleviates asthmatic airway inflammation through the miR-34a-5p/Notch1 pathway associated with Treg/Th17 immune balance.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "43163647",
+          "title": "The IL-10-mediated cellular interaction network in the hepatocellular carcinoma immune microenvironment: from immunosuppression to therapeutic opportunities.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 296.6,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.558323,
+        "novelty_distribution": {
+          "indirect_or_partial": 0.39938682370043826,
+          "established_benchmark": 0.04229045763099618,
+          "white_space_discovery": 0.5583227186685656
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 1.5088,
+        "evidence_maturity_confidence": 0.519376,
+        "direct_human_test_prob": 0.008942,
+        "direct_human_test_confidence": 0.991058
+      }
+    },
+    "treg_tyk2_kd_storm": {
+      "run_key": "treg_tyk2_kd_storm",
+      "compartment": "cd4_treg",
+      "target": "TYK2 Knockdown + IL-6/IL-23 Storm",
+      "hypothesis": "TYK2 knockdown blocks IL-23-driven pathogenic Th17 conversion in human CD4+/Treg cells while sparing IL-2/STAT5 FOXP3 regulatory maintenance.",
+      "europepmc_query": "TYK2 AND \"IL-23\" AND (\"Treg\" OR \"CD4\") AND (\"Th17\" OR \"FOXP3\") AND human",
+      "europepmc_hit_count": 1491,
+      "top_papers": [
+        {
+          "pmid": "42432708",
+          "title": "Phosphorylated TYK2 orchestrates the pathogenic program of CD4\u2009+\u2009T cells in the development of CNS autoimmunity.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42577425",
+          "title": "Impact of dermatology targeted immunotherapies on autoimmune thyroid diseases: cytokine-network crosstalk and thyroid safety.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42720713",
+          "title": "Molecular Signature and miRNA Pattern of CD4\u2009+\u2009T Lymphocytes in Plaque Psoriasis.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 188.7,
+        "output_tokens": 0,
+        "novelty_choice": "indirect_or_partial",
+        "novelty_confidence": 0.558285,
+        "novelty_distribution": {
+          "established_benchmark": 0.06284081925892049,
+          "indirect_or_partial": 0.5582852912969992,
+          "white_space_discovery": 0.37887388944408035
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 1.7637,
+        "evidence_maturity_confidence": 0.608054,
+        "direct_human_test_prob": 0.016712,
+        "direct_human_test_confidence": 0.983288
+      }
+    },
+    "treg_stat3_kd_storm": {
+      "run_key": "treg_stat3_kd_storm",
+      "compartment": "cd4_treg",
+      "target": "STAT3 Knockdown + IL-6/IL-23 Storm",
+      "hypothesis": "STAT3 knockdown directly blocks dual IL-6 + IL-23 STAT3 signaling in human regulatory T cells, preventing FOXP3 loss and inflammatory Th17 skewing.",
+      "europepmc_query": "STAT3 AND \"IL-6\" AND \"IL-23\" AND \"FOXP3\" AND \"human Treg\"",
+      "europepmc_hit_count": 166,
+      "top_papers": [
+        {
+          "pmid": "42720713",
+          "title": "Molecular Signature and miRNA Pattern of CD4\u2009+\u2009T Lymphocytes in Plaque Psoriasis.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42086904",
+          "title": "Costimulation loss enhances IL-2-driven Treg generation by PI3K-STAT3 inhibition in CNS autoimmunity.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42675035",
+          "title": "Regulatory T cell induction strategies and applications in the treatment of immune and non-immune diseases.",
+          "journal": "Preprint",
+          "year": "2026"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 168.3,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.479361,
+        "novelty_distribution": {
+          "established_benchmark": 0.06700718550512175,
+          "indirect_or_partial": 0.4536322421251417,
+          "white_space_discovery": 0.4793605723697365
+        },
+        "abstained_to_human_review": true,
+        "evidence_maturity_expected_0_to_4": 1.5816,
+        "evidence_maturity_confidence": 0.563771,
+        "direct_human_test_prob": 0.01512,
+        "direct_human_test_confidence": 0.98488
+      }
+    },
+    "treg_ptpn2_kd_storm": {
+      "run_key": "treg_ptpn2_kd_storm",
+      "compartment": "cd4_treg",
+      "target": "PTPN2 Knockdown + IL-6/IL-23 Storm",
+      "hypothesis": "PTPN2 knockdown in primary human Treg/CD4 T cells under combined IL-6 + IL-23 storm modulates STAT5 vs STAT1/3 balance to test whether FOXP3 stability is preserved or subverted.",
+      "europepmc_query": "PTPN2 AND \"IL-6\" AND \"IL-23\" AND \"human Treg\" AND \"single-cell\"",
+      "europepmc_hit_count": 1,
+      "top_papers": [
+        {
+          "pmid": "31694708",
+          "title": "34th Annual Meeting & Pre-Conference Programs of the Society for Immunotherapy of Cancer (SITC 2019): part 2 : National Harbor, MD, USA. 10 November 2019.",
+          "journal": "Preprint",
+          "year": "2019"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 219.3,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.901619,
+        "novelty_distribution": {
+          "white_space_discovery": 0.9016193165780597,
+          "indirect_or_partial": 0.08061659776981121,
+          "established_benchmark": 0.017764085652129048
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.6522,
+        "evidence_maturity_confidence": 0.65147,
+        "direct_human_test_prob": 0.014317,
+        "direct_human_test_confidence": 0.985683
+      }
+    },
+    "treg_prdm1_act_storm": {
+      "run_key": "treg_prdm1_act_storm",
+      "compartment": "cd4_treg",
+      "target": "PRDM1 (Blimp-1) Activation + IL-6/IL-23 Storm",
+      "hypothesis": "Transcriptional activation of PRDM1 (Blimp-1) in primary human CD4+/Treg cells under dual IL-6 + IL-23 storm locks effector-Treg identity (IL10, CTLA4, ICOS) against Th17 conversion.",
+      "europepmc_query": "(PRDM1 OR \"Blimp-1\") AND (\"CRISPRa\" OR overexpression) AND \"IL-6\" AND \"IL-23\" AND \"human Treg\"",
+      "europepmc_hit_count": 16,
+      "top_papers": [
+        {
+          "pmid": "42720713",
+          "title": "Molecular Signature and miRNA Pattern of CD4\u2009+\u2009T Lymphocytes in Plaque Psoriasis.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "42675035",
+          "title": "Regulatory T cell induction strategies and applications in the treatment of immune and non-immune diseases.",
+          "journal": "Preprint",
+          "year": "2026"
+        },
+        {
+          "pmid": "37336954",
+          "title": "The role of transcription factors in shaping regulatory T cell identity.",
+          "journal": "Preprint",
+          "year": "2023"
+        }
+      ],
+      "decision2": {
+        "model_id": "gemini-decision-2",
+        "latency_ms": 195.6,
+        "output_tokens": 0,
+        "novelty_choice": "white_space_discovery",
+        "novelty_confidence": 0.795903,
+        "novelty_distribution": {
+          "indirect_or_partial": 0.17909517782786671,
+          "established_benchmark": 0.02500176071540837,
+          "white_space_discovery": 0.7959030614567248
+        },
+        "abstained_to_human_review": false,
+        "evidence_maturity_expected_0_to_4": 0.8412,
+        "evidence_maturity_confidence": 0.662729,
+        "direct_human_test_prob": 0.010098,
+        "direct_human_test_confidence": 0.989902
+      }
+    }
+  }
+}
